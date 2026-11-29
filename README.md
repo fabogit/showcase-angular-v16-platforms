@@ -1,4 +1,4 @@
-# showcase-angular-v16-platforms
+# angular-v16-platforms
 
 > A multi-platform showcase collection of 10 enterprise Angular 16 applications spanning Progressive Web Apps (PWA), Electron desktop, Capacitor mobile, SSR, Scully SSG, and Nx NgRx monorepos.
 
@@ -8,12 +8,12 @@
 
 ## 📌 Architecture & Overview
 
-`angular-V16-projects` is an exhaustive enterprise showcase and architectural reference demonstrating the multi-platform capabilities of Angular 16. It collects 10 distinct, fully functional project implementations that explore different deployment targets, state management paradigms, and build tools.
+`angular-v16-platforms` is an exhaustive enterprise showcase and architectural reference demonstrating the multi-platform capabilities of Angular 16. It collects 10 distinct, fully functional project implementations that explore different deployment targets, state management paradigms, and build tools.
 
 The repository spans web, desktop, mobile, component packaging, and developer tooling:
 
 ```
-angular-V16-projects/
+angular-v16-platforms/
 ├── 01_basic-app                   # Core Angular 16: Standalone components, signals & reactivity
 ├── 02_spa-ssg-blog                # Jamstack / SSG: Pre-rendered static blog engine via Scully
 ├── 03_issue-tracker               # Reactive Forms: Dynamic validation, form arrays & UI controls
